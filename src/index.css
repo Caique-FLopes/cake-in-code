@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Encode+Sans:wght@100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  color: var(--light-default);
+  font-family: 'Encode Sans', sans-serif;
+}
+
+body {
+  --dark-default: #030413;
+  --light-default: #c7caf7;
+  --light-opacity: rgba(199, 202, 247, 0.5);
+  --pink: #c46ffd;
+  --purple: #7e42f5;
+  --green: #51faaa;
+  --blue: #56cdfd;
+  --red: #ff717d;
+  --yellow: #f5c542;
+
+  padding: 1.5rem 4.5rem 0;
+  background: url('./assets/background.svg') top center no-repeat,
+    var(--dark-default);
+}
+
+.internal-container {
+  /* border: 1px solid red; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}

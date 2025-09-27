@@ -1,0 +1,40 @@
+.header {
+  border: 1px solid var(--light-default);
+  border-radius: 1.5rem;
+  padding: 1.25rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--light-opacity);
+  align-items: center;
+}
+
+.nav {
+}
+.button {
+  display: none;
+}
+.ul {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+}
+.link {
+  display: block;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  position: relative;
+  text-align: center;
+}
+.link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  position: absolute;
+  background-color: var(--light-default);
+  left: 0;
+  transition: all 0.5s ease-in-out;
+}
+.link:hover::after {
+  width: 100%;
+}

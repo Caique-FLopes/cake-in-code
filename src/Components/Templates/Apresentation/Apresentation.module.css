@@ -1,0 +1,25 @@
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.titleBanner {
+  color: #f3f3f3;
+  font-size: 3.25rem;
+  text-align: center;
+}
+.titleBanner > span {
+  background-image: linear-gradient(var(--yellow), var(--purple));
+  color: transparent;
+  background-clip: text;
+}
+.button {
+  font-size: 1.5rem;
+  color: var(--dark-default);
+  background-color: var(--green);
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+}
+.imgProfile {
+}
