@@ -25,6 +25,9 @@ body {
   background: url('./assets/background.svg') top center no-repeat,
     var(--dark-default);
 }
+section {
+  margin-top: 5rem;
+}
 
 .internal-container {
   /* border: 1px solid red; */
@@ -33,4 +36,31 @@ body {
   justify-content: center;
   align-items: center;
   gap: 1rem;
+}
+
+.container-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.buttonTrajectory {
+  font-size: 1.5rem;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  height: auto;
+  align-items: center;
+  border-radius: 1.5rem;
+  background: var(--light-opacity);
+  border: 1px solid var(--light-default);
+  transition: all ease-in-out 0.2s;
+}
+
+.buttonTrajectory:hover {
+  background-color: #f1f1f1;
 }

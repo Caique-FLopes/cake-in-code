@@ -1,12 +1,14 @@
 {
-  "empresas": [
-    {
-      "titulo": "Desenvolvedor de Aplicativos Móveis",
-      "subtitulo": "Aplicativos Multiplataforma (IOS e Android) com foco em funcionalidades offline",
-      "descricao": "Desenvolvimento do Aplicativo Storer Ponto. O aplicativo faz parto do ecosistema Storer, sendo utilizado para recuperação e validação do inicio de jornada de trabalho. Atuei realziando implementações robustas como: registro de geolocalização em tempo real, funcionalidades e persistencia de informação offline e histórico em formato de agenda do histórico de trabalho.",
-      "imagens": [],
-      "empresa": "Storer",
-      "tipo": "mobile"
-    }
-  ]
+  "tragetoria": {
+    "empresas": [
+      {
+        "titulo": "Desenvolvedor de Aplicativos Móveis",
+        "subtitulo": "Aplicativos Multiplataforma (IOS e Android) com foco em funcionalidades offline",
+        "descricao": "Desenvolvimento do Aplicativo Storer Ponto. O aplicativo faz parte do ecosistema Storer, sendo utilizado para recuperação e validação do inicio de jornada de trabalho. Atuei realizando implementações robustas como: registro de geolocalização em tempo real, funcionalidades e persistencia de informação offline e histórico em formato de agenda do histórico de trabalho.",
+        "imagens": [],
+        "empresa": "Storer",
+        "tipo": "mobile"
+      }
+    ]
+  }
 }

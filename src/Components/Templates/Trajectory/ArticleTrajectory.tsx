@@ -1,22 +1,29 @@
 import React from 'react';
 import type { IArticleTrajectory } from '../../../Types/Types';
+import styles from './Trajectory.module.css';
 
 interface Props {
   data: IArticleTrajectory;
 }
 
-const ArticleTrajectory: React.FC<Props> = () => {
+const ArticleTrajectory: React.FC<Props> = ({ data }) => {
+  const { titulo, subtitulo, descricao } = data;
+
+  const textoDescricao = descricao.split('. ');
+
   return (
-    <article>
+    <article className={styles.articleTrajectory}>
       <header>
         <img src="" alt="" />
-        <h3></h3>
-        <h4></h4>
+        <h3>{titulo}</h3>
+        <h4>{subtitulo}</h4>
       </header>
       <div>
         <div></div>
         <div>
-          <p></p>
+          {textoDescricao.map((paragrafo, i) => (
+            <p key={'paragrafo' + i}>{paragrafo}</p>
+          ))}
         </div>
       </div>
     </article>
